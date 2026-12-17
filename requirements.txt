@@ -1,0 +1,11 @@
+streamlit==1.68.0
+SQLAlchemy==2.1.10
+openai==2.54.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+requests==2.34.2
+imageio-ffmpeg==0.8.2
+faster-whisper==1.2.1
+scenedetect==0.7.4
+opencv-python==5.1.0.95
+numpy==2.5.5

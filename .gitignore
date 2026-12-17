@@ -1,0 +1,11 @@
+.env
+.env.*
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+.pytest_cache/
+*.sqlite*
+*.db*
+data/private/
+uploads/
+*.log
